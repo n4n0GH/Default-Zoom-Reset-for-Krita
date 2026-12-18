@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=defaultZoomReset
+X-Python-2-Compatible=false
+X-Krita-Manual=Manual.html
+Name=Open Documents at 100% Zoom
+Comment=Sets every newly opened view to 100% zoom instead of fit-to-page
